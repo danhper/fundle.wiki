@@ -8,6 +8,9 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 ## List of compatible packages
 
+* [etc/bass](https://github.com/edc/bass)  
+  Make Bash utilities usable in Fish shell
+
 * [tuvistavie/fish-completion-helpers](https://github.com/tuvistavie/fish-completion-helpers)  
   Simple helper functions to write completions more easily.
 
