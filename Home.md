@@ -8,6 +8,11 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 ## List of compatible packages
 
+* [tuvistavie/fish-completion-helpers](https://github.com/tuvistavie/fish-completion-helpers)  
+  Simple helper functions to write completions more easily.
+
 * [tuvistavie/fish-fastdir](https://github.com/tuvistavie/fish-fastdir)  
   Aliases and functions to improve navigation through directories.
 
+* [tuvistavie/fish-ssh-agent](https://github.com/tuvistavie/fish-ssh-agent)  
+  Set up `ssh-agent` to run on shell start, avoiding you to retype your ssh passphrase multiple times.
