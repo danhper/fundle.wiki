@@ -19,3 +19,6 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 * [tuvistavie/fish-ssh-agent](https://github.com/tuvistavie/fish-ssh-agent)  
   Set up `ssh-agent` to run on shell start, avoiding you to retype your ssh passphrase multiple times.
+
+* [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
+  A port of oh-my-zsh afowler theme to fish.
