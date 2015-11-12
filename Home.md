@@ -22,3 +22,6 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 * [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
   A port of oh-my-zsh afowler theme to fish.
+
+* [joehillen/to-fish](https://github.com/joehillen/to-fish)
+  A directory bookmarking tool
