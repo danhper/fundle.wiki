@@ -25,3 +25,6 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 * [joehillen/to-fish](https://github.com/joehillen/to-fish)  
   A directory bookmarking tool
+
+* [arzig/nvm-fish](https://github.com/arzig/nvm-fish)
+   Wrap bass and nvm together to persist the set nvm version universally.
