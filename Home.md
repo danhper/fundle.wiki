@@ -8,8 +8,14 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 ## List of compatible packages
 
+* [arzig/nvm-fish](https://github.com/arzig/nvm-fish)  
+  A wrapper for nvm that makes version changes universal.
+
 * [edc/bass](https://github.com/edc/bass)  
   Make Bash utilities usable in Fish shell
+
+* [joehillen/to-fish](https://github.com/joehillen/to-fish)  
+  A directory bookmarking tool
 
 * [tuvistavie/fish-completion-helpers](https://github.com/tuvistavie/fish-completion-helpers)  
   Simple helper functions to write completions more easily.
@@ -22,9 +28,3 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 * [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
   A port of oh-my-zsh afowler theme to fish.
-
-* [joehillen/to-fish](https://github.com/joehillen/to-fish)  
-  A directory bookmarking tool
-
-* [arzig/nvm-fish](https://github.com/arzig/nvm-fish)  
-  A wrapper for nvm that makes version changes universal.
