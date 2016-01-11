@@ -8,6 +8,8 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 ## List of compatible packages
 
+### Utilities
+
 * [arzig/nvm-fish](https://github.com/arzig/nvm-fish)  
   A wrapper for nvm that makes version changes universal.
 
@@ -17,17 +19,25 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 * [joehillen/to-fish](https://github.com/joehillen/to-fish)  
   A directory bookmarking tool
 
-* [tuvistavie/fish-completion-helpers](https://github.com/tuvistavie/fish-completion-helpers)  
-  Simple helper functions to write completions more easily.
-
 * [tuvistavie/fish-fastdir](https://github.com/tuvistavie/fish-fastdir)  
   Aliases and functions to improve navigation through directories.
 
 * [tuvistavie/fish-ssh-agent](https://github.com/tuvistavie/fish-ssh-agent)  
   Set up `ssh-agent` to run on shell start, avoiding you to retype your ssh passphrase multiple times.
 
-* [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
-  A port of oh-my-zsh afowler theme to fish.
+### Themes
 
 * [paradox460/paradox-theme](https://github.com/paradox460/paradox-theme)  
   A clean fish theme.
+
+* [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
+  A port of oh-my-zsh afowler theme to fish.
+
+
+### Completions
+
+* [tuvistavie/fish-completion-helpers](https://github.com/tuvistavie/fish-completion-helpers)  
+  Simple helper functions to write completions more easily.
+
+* [tuvistavie/fish-gcalcli](https://github.com/tuvistavie/fish-gcalcli)  
+  Completions for [gcalcli](https://github.com/insanum/gcalcli)
