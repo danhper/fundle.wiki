@@ -29,4 +29,5 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 * [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
   A port of oh-my-zsh afowler theme to fish.
 
-* [paradox460/paradox-theme](https://github.com/paradox460/paradox-theme). A clean fish theme.
+* [paradox460/paradox-theme](https://github.com/paradox460/paradox-theme)
+  A clean fish theme.
