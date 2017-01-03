@@ -30,6 +30,9 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 
 ### Themes
 
+* [hauleth/agnoster](https://github.com/hauleth/agnoster)
+  Agnoster based fish theme with customizable parts
+
 * [paradox460/paradox-theme](https://github.com/paradox460/paradox-theme)  
   A clean fish theme.
 
