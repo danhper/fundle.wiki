@@ -39,6 +39,8 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 * [tuvistavie/fish-theme-afowler](https://github.com/tuvistavie/fish-theme-afowler)  
   A port of oh-my-zsh afowler theme to fish.
 
+* [shkm/fish-vimple](https://github.com/shkm/fish-vimple)  
+  A simple fish theme which shows git info and a vi-mode-aware prompt.
 
 ### Completions
 
