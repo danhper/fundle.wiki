@@ -16,7 +16,7 @@ on the core to work. If the plugins work successfully for you, feel free to add 
 * [edc/bass](https://github.com/edc/bass)  
   Make Bash utilities usable in Fish shell
 
-* [joehillen/ev-fish](https://github.com/joehillen/to-fish)
+* [joehillen/ev-fish](https://github.com/joehillen/ev-fish)
   `envdir` for fish. Load environment variables from files in directories on demand.
 
 * [joehillen/to-fish](https://github.com/joehillen/to-fish)  
